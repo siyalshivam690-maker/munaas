@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRADE WITH MUNAAF </title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #021235 0%, #000c24 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px 10px;
+      color: #ffffff;
+    }
+
+    /* Inner Card Container */
+    .card {
+      background: #041026;
+      border: 1px solid #0f274a;
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: center;
+      width: 100%;
+      max-width: 380px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Profile Image Container */
+    .profile-container {
+      display: inline-block;
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .profile-img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #00f2ff;
+      box-shadow: 0 0 15px rgba(0, 242, 255, 0.6);
+      display: block;
+    }
+
+    /* Title */
+    h1 {
+      font-family: 'Georgia', serif;
+      font-size: 20px;
+      letter-spacing: 1px;
+      margin-bottom: 24px;
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    /* Telegram Button */
+    .btn-telegram {
+      display: block;
+      width: 100%;
+      background: linear-gradient(90deg, #00f0b5 0%, #00e575 100%);
+      color: #000000;
+      padding: 14px 20px;
+      text-decoration: none;
+      border-radius: 28px;
+      font-weight: 700;
+      font-size: 16px;
+      box-shadow: 0 4px 15px rgba(0, 240, 181, 0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-telegram:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 240, 181, 0.5);
+    }
+
+    /* Details List */
+    .info-box {
+      margin: 24px 0;
+      font-size: 14px;
+      line-height: 1.8;
+      color: #e0e6ed;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    /* Timer Text */
+    .redirect-text {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 28px 0 16px 0;
+      color: #384c66;
+    }
+
+    /* Disclaimer */
+    .disclaimer {
+      font-size: 11px;
+      color: #7a8b9e;
+      line-height: 1.4;
+      padding: 0 10px;
+    }
+  </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3621316528006960');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3621316528006960&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+  <div class="card">
+    
+    <!-- Profile Image -->
+    <div class="profile-container">
+      <img class="profile-img" alt="munaaf" src="mnf.jpg">
+    </div>
+
+    <!-- Main Title -->
+    <h1>TRADE WITH MUNAAF</h1>
+
+    <!-- First Telegram Button -->
+    <a href="https://t.me/+KE7tyaw4pDU4OGJl" target="_blank" class="btn-telegram">
+      Join Telegram
+    </a>
+
+    <!-- Details / Highlights -->
+    <div class="info-box">
+      <div class="info-item">📊 NIFTY · BANKNIFTY · SENSEX</div>
+      <div class="info-item">✅ DAILY CALLS AVAILABLE</div>
+      <div class="info-item">⭐ 95% Accuracy</div>
+      <div class="info-item">🎯 6+ Years Experience</div>
+    </div>
+
+    <!-- Second Telegram Button -->
+    <a href="https://t.me/+KE7tyaw4pDU4OGJl" target="_blank" class="btn-telegram">
+      Join Telegram
+    </a>
+
+    <!-- Active Countdown Timer -->
+    <div class="redirect-text">Redirecting in <span id="countdown">10</span>s...</div>
+
+    <!-- Disclaimer -->
+    <p class="disclaimer">
+      Disclaimer: This is for educational purposes only. We are not SEBI registered.
+    </p>
+
+  </div>
+
+  <!-- Redirection JavaScript -->
+  <script>
+    let seconds = 10;
+    const countdownElement = document.getElementById('countdown');
+    const targetUrl = "https://t.me/+KE7tyaw4pDU4OGJl";
+
+    const timer = setInterval(() => {
+      seconds--;
+      if (countdownElement) {
+        countdownElement.textContent = seconds;
+      }
+
+      if (seconds <= 0) {
+        clearInterval(timer);
+        window.location.href = targetUrl;
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
